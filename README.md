@@ -2,9 +2,9 @@
 AWS LOAD BALANCER
 
 
-# REG NUMBER: 212225230073
-# NAME: GAUTAM P
-## AIM
+## REG NUMBER: 212225230073
+## NAME: GAUTAM P
+# AIM
 To use Elastic Load Balancing (ELB) and Auto Scaling services to load balance and automatically scale an AWS infrastructure.
 
 ## ALGORITHM
